@@ -1,0 +1,2 @@
+[14-Jun-2025 20:49:17 America/New_York] PHP Fatal error:  Couldn't execute method Illuminate\Container\Container::offsetGet in Unknown on line 0
+[03-Aug-2025 08:00:36 America/New_York] PHP Fatal error:  Couldn't execute method ComposerAutoloaderInit7e8c3c14ff33b199b4a0838993eb8423::loadClassLoader in Unknown on line 0
